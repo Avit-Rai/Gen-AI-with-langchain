@@ -2,3 +2,4 @@ genAI-lang/
 
 _pycache__/
 
+.env
